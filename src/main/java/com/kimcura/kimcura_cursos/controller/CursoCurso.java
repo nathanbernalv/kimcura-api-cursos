@@ -42,11 +42,6 @@ public class CursoCurso {
         return cursoService.removeCursoById(id) ? ResponseEntity.ok(): ResponseEntity.status(404);
     }
   
-    @PutMapping("duplicate/{id}")
-    public CursoModel duplicateCursoById(@PathVariable UUID id) {
-        return cursoService.duplicateCursoById(id);
-    }
-
     @PutMapping
     public CursoModel setCurso(@RequestBody CursoModel curso) {
         return cursoService.createCurso(curso);

@@ -47,8 +47,8 @@ public class CursoServiceImpl implements CursoService {
         }
     }   
   
-    public CursoModel setCurso(CursoModel usuario) {
-        return cursoRepository.save(usuario);
+    public CursoModel setCurso(CursoModel curso) {
+        return cursoRepository.save(curso);
     }
     
     

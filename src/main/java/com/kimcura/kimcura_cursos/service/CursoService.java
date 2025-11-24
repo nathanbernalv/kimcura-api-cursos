@@ -8,10 +8,9 @@ import com.kimcura.kimcura_cursos.mdel.CursoModel;
 
 public interface CursoService {
 
-    CursoModel createUsuario(CursoModel usuario);
-    Optional<CursoModel> getUsuarioById(UUID id);
-    List<CursoModel> getAllUsuarios();
-    Boolean removeUsuarioById(UUID id);
-    CursoModel duplicateUsuarioById(UUID id);
+    CursoModel createCurso(CursoModel curos);
+    Optional<CursoModel> getCursoById(UUID id);
+    List<CursoModel> getAllCursos();
+    Boolean removeCursoById(UUID id);
     
 }
