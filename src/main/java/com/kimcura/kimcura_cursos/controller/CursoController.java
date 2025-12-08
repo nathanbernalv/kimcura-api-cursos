@@ -36,8 +36,8 @@ public class CursoController {
     }
 
     @DeleteMapping("{id}")
-    public ResponseEntity.BodyBuilder removeCursoModel(@PathVariable UUID id) {   
-        return cursoService.removeCursoById(id) ? ResponseEntity.ok(): ResponseEntity.status(404);
+    public ResponseEntity<Void> removeCursoModel(@PathVariable UUID id) {
+        return cursoService.removeCursoById(id) ? ResponseEntity.ok().build() : ResponseEntity.status(404).build();
     }
   
     @PutMapping
