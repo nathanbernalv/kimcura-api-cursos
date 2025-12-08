@@ -1,7 +1,6 @@
 package com.kimcura.kimcura_cursos.controller;
 
 import java.util.List;
-import java.util.Optional;
 import java.util.UUID;
 
 import org.springframework.http.ResponseEntity;
@@ -13,8 +12,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.kimcura.kimcura_cursos.entity.CursoModel;
-import com.kimcura.kimcura_cursos.repository.CursoRepository;
+import com.kimcura.kimcura_cursos.dto.CursoDTO;
 import com.kimcura.kimcura_cursos.service.CursoService;
 
 @RestController
@@ -23,17 +21,17 @@ public class CursoController {
 
     private CursoService cursoService;
 
-    public CursoController(CursoService cursoService, CursoRepository cursoRepository) {
+    public CursoController(CursoService cursoService) {
         this.cursoService = cursoService;
     }
 
     @GetMapping
-    public List<CursoModel> getAllCursoModel() {
+    public List<CursoDTO> getAllCursoModel() {
         return cursoService.getAllCursos();
     }
     
     @GetMapping("{id}")
-    public Optional<CursoModel> getCursoById(@PathVariable UUID id) {
+    public CursoDTO getCursoById(@PathVariable UUID id) {
         return cursoService.getCursoById(id);
     }
 
@@ -43,7 +41,7 @@ public class CursoController {
     }
   
     @PutMapping
-    public CursoModel setCurso(@RequestBody CursoModel curso) {
+    public CursoDTO setCurso(@RequestBody CursoDTO curso) {
         return cursoService.createCurso(curso);
     }
 

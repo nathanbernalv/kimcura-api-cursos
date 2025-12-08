@@ -12,7 +12,7 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "classes")
-public class CursoModel {
+public class CursoEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
@@ -20,8 +20,8 @@ public class CursoModel {
     private UUID id;
     @Column(name = "school_id")
     private UUID schoolId;
-    @Column(name = "teacher")
-    private String teacher;
+    @Column(name = "teacher_id")
+    private UUID teacherId;
     @Column(name = "name")
     private String name;
     @Column(name = "grade_level")
@@ -43,11 +43,11 @@ public class CursoModel {
     public void setSchoolId(UUID schoolId) {
         this.schoolId = schoolId;
     }
-    public String getTeacher() {
-        return teacher;
+    public UUID getTeacherId() {
+        return teacherId;
     }
-    public void setTeacher(String teacher) {
-        this.teacher = teacher;
+    public void setTeacherId(UUID teacherId) {
+        this.teacherId = teacherId;
     }
     public String getName() {
         return name;
