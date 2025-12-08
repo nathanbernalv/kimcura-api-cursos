@@ -13,17 +13,17 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.kimcura.kimcura_cursos.mdel.CursoModel;
+import com.kimcura.kimcura_cursos.entity.CursoModel;
 import com.kimcura.kimcura_cursos.repository.CursoRepository;
 import com.kimcura.kimcura_cursos.service.CursoService;
 
 @RestController
 @RequestMapping("/cursos")
-public class CursoCurso {
+public class CursoController {
 
     private CursoService cursoService;
 
-    public CursoCurso(CursoService cursoService, CursoRepository cursoRepository) {
+    public CursoController(CursoService cursoService, CursoRepository cursoRepository) {
         this.cursoService = cursoService;
     }
 

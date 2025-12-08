@@ -8,7 +8,7 @@ import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 
-import com.kimcura.kimcura_cursos.mdel.CursoModel;
+import com.kimcura.kimcura_cursos.entity.CursoModel;
 
 import jakarta.transaction.Transactional;
 

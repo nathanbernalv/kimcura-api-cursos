@@ -7,7 +7,7 @@ import java.util.UUID;
 import org.springframework.dao.EmptyResultDataAccessException;
 import org.springframework.stereotype.Service;
 
-import com.kimcura.kimcura_cursos.mdel.CursoModel;
+import com.kimcura.kimcura_cursos.entity.CursoModel;
 import com.kimcura.kimcura_cursos.repository.CursoRepository;
 
 import jakarta.transaction.Transactional;

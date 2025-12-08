@@ -1,4 +1,4 @@
-package com.kimcura.kimcura_cursos.mdel;
+package com.kimcura.kimcura_cursos.entity;
 
 import java.sql.Date;
 import java.util.UUID;

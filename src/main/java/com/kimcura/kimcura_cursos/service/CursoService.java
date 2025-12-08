@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
-import com.kimcura.kimcura_cursos.mdel.CursoModel;
+import com.kimcura.kimcura_cursos.entity.CursoModel;
 
 public interface CursoService {
 
